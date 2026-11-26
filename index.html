@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caller Number Locator — iOS Caller ID, Reverse Phone Lookup &amp; Spam Blocker</title>
+  <meta name="description" content="Identify unknown callers in real time on iOS. Caller Number Locator delivers reverse phone lookup, explainable Number DNA risk scores, Apple Call Directory spam blocking, Who Searched Me alerts, and consent-only Trusted Circle location sharing." />
+  <meta name="keywords" content="caller number locator, reverse phone lookup ios, caller id app iphone, spam call blocker ios, apple call directory blocker, unknown caller identification, phone number risk score, number dna, who searched my phone number, consent location sharing app, trusted circle map, robocall blocker iphone, international caller id" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#27730F" />
+  <link rel="canonical" href="https://aitfadillatifa.github.io/caller-number-locator/" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/app-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Caller Number Locator" />
+  <meta property="og:title" content="Caller Number Locator — Real-Time Caller ID, Spam Radar &amp; Consent Location for iOS" />
+  <meta property="og:description" content="Reverse phone lookup, explainable Number DNA risk scoring, native Apple CallKit spam blocking, and strictly consent-based Trusted Circle location sharing." />
+  <meta property="og:url" content="https://aitfadillatifa.github.io/caller-number-locator/" />
+  <meta property="og:image" content="https://aitfadillatifa.github.io/caller-number-locator/assets/og-banner.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Caller Number Locator iOS app banner showing Call Shield and Phone Intelligence" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Caller Number Locator — Real-Time iOS Caller ID &amp; Spam Protection" />
+  <meta name="twitter:description" content="Identify unknown callers, inspect Number DNA risk scores, block spam natively via Apple CallKit, and share approximate location only with consent." />
+  <meta name="twitter:image" content="https://aitfadillatifa.github.io/caller-number-locator/assets/og-banner.png" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data: SoftwareApplication + Organization + WebSite + VideoObject + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://aitfadillatifa.github.io/caller-number-locator/#organization",
+        "name": "Caller Number Locator",
+        "url": "https://aitfadillatifa.github.io/caller-number-locator/",
+        "logo": "https://aitfadillatifa.github.io/caller-number-locator/assets/app-icon.png",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "url": "https://aitfadillatifa.github.io/caller-number-locator/contact.html",
+          "email": "support@callernumberlocator.app",
+          "availableLanguage": ["English"]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://aitfadillatifa.github.io/caller-number-locator/#website",
+        "url": "https://aitfadillatifa.github.io/caller-number-locator/",
+        "name": "Caller Number Locator",
+        "publisher": { "@id": "https://aitfadillatifa.github.io/caller-number-locator/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Caller Number Locator",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "iOS 17.0 or later",
+        "url": "https://aitfadillatifa.github.io/caller-number-locator/",
+        "image": "https://aitfadillatifa.github.io/caller-number-locator/assets/hero-showcase.png",
+        "screenshot": "https://aitfadillatifa.github.io/caller-number-locator/assets/hero-showcase.png",
+        "description": "Real-time iOS caller identification, reverse phone lookup, explainable Number DNA risk scoring, native Apple Call Directory spam blocking, Who Searched Me alerts, and consent-only Trusted Circle location sharing.",
+        "featureList": [
+          "International reverse phone lookup across 190+ country dial codes",
+          "Explainable 0-100 Number DNA risk scoring and carrier prefix allocation",
+          "Native iOS CallKit Call Directory spam blocking and caller identification",
+          "Community Spam Radar with duplicate-proof reporting and moderation",
+          "Consent-only approximate (~1.5 km) location sharing with Trusted Circle",
+          "Who Searched Me activity analytics and Premium Invisible Mode",
+          "Zero-plaintext PIN security with 210,000-iteration PBKDF2-HMAC-SHA256"
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Tier",
+            "price": "0.00",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Weekly Premium (Locator_weekly)",
+            "price": "3.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Monthly Premium (Locator_monthly)",
+            "price": "5.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Yearly Premium (Locator_yearly)",
+            "price": "69.99",
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Caller Number Locator — iOS Phone Intelligence Walkthrough",
+        "description": "See how Caller Number Locator scans incoming numbers, computes explainable Number DNA risk scores, blocks spam via Apple CallKit, and protects privacy with consent-only approximate location halos.",
+        "thumbnailUrl": "https://aitfadillatifa.github.io/caller-number-locator/assets/video-poster.png",
+        "contentUrl": "https://aitfadillatifa.github.io/caller-number-locator/assets/demo-preview.mp4",
+        "uploadDate": "2026-11-26T00:00:00Z",
+        "duration": "PT9S"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can Caller Number Locator track a phone number without the owner's consent?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Caller Number Locator never tracks any device from a phone number alone. Location sharing is strictly voluntary, requires explicit iOS Core Location permission and an in-app opt-in toggle, publishes only a quantized ~1.5 km approximate city region by default, expires automatically, and can be revoked and permanently erased for free at any time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does iOS spam call blocking work with Apple Call Directory?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Caller Number Locator syncs your personal blocklist and high-confidence community spam numbers to its native Apple CallKit Call Directory Extension via a secure App Group. Enable Caller Number Locator in iPhone Settings > Apps > Phone > Call Blocking & Identification for native incoming call filtering without intercepting call audio or SMS."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is Number DNA and how is the 0-100 risk score calculated?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Number DNA is an explainable telemetry profile for any international E.164 phone number. It combines country dial metadata, carrier prefix allocation, line type, profile registration status, verification transparency, and community spam reports into a clear 0-100 risk score where every contributing factor is itemized."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What subscription plans are available and how do I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Caller Number Locator offers a free tier (including always-free privacy controls and turning off location sharing) plus optional auto-renewing Premium subscriptions via Apple StoreKit 2: Weekly ($3.99/week), Monthly ($5.99/month), and Yearly ($69.99/year). Cancel anytime in iPhone Settings > Apple Account > Subscriptions at least 24 hours before renewal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I dispute a spam label or remove my phone number?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can flag impersonation or dispute any community spam label directly from the Number Profile screen inside the app, delete your account permanently in Settings > Delete Account Permanently, or submit a fast-track removal request on our Contact Us page."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Caller Number Locator Home">
+        <img src="assets/app-icon.png" alt="Caller Number Locator app icon" width="40" height="40" />
+        <span>
+          Caller Number Locator
+          <span class="brand-sub">iOS Phone Intelligence Hub</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#demo">Demo</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-use.html">Terms of Use</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch Theme">🌙</button>
+        <a class="btn btn-primary btn-sm" href="#pricing">Get iOS App</a>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">● iOS 17+ Native · Apple CallKit &amp; StoreKit 2</span>
+          <h1>Identify Any Caller in <span class="highlight">Real Time</span> — Without Sacrificing Privacy.</h1>
+          <p class="hero-lead">
+            <strong>Caller Number Locator</strong> is the privacy-first reverse phone lookup, Number DNA risk analyzer, native iOS spam call blocker, and consent-only Trusted Circle location hub built for modern iPhone users.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#pricing">Explore Premium Plans →</a>
+            <a class="btn btn-secondary" href="#simulator">Try Number DNA Preview</a>
+          </div>
+
+          <div class="trust-row" aria-label="Key trust commitments">
+            <span class="trust-item"><span class="trust-dot"></span>Zero Covert Tracking</span>
+            <span class="trust-item"><span class="trust-dot"></span>PBKDF2-SHA256 PIN Hardening</span>
+            <span class="trust-item"><span class="trust-dot"></span>Free Instant Location Revoke</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="assets/hero-showcase.png"
+            alt="Caller Number Locator iPhone interface showing Call Shield Active, Number DNA 15/100 Low Risk ring, and Consent-Only Trusted Circle card"
+            width="1400"
+            height="1050"
+            fetchpriority="high"
+          />
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats-strip" aria-label="Platform capabilities">
+          <div class="stat-card">
+            <div class="stat-value">190+</div>
+            <div class="stat-label">International E.164 country dial codes supported</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">210,000×</div>
+            <div class="stat-label">PBKDF2-HMAC-SHA256 PIN stretching iterations</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">~1.5 km</div>
+            <div class="stat-label">Default quantized consent privacy halo</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">100% Free</div>
+            <div class="stat-label">To disable location sharing &amp; erase stored signals</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Demo Video Showcase -->
+    <section class="section" id="demo">
+      <div class="container">
+        <div class="section-header center">
+          <span class="pill">Interactive Motion Walkthrough</span>
+          <h2>See Real-Time Caller ID, Number DNA &amp; Consent Location in Action</h2>
+          <p>Watch how Caller Number Locator scans unknown international numbers, scores spam reputation, and protects your family's privacy with opt-in location halos.</p>
+        </div>
+
+        <div class="video-shell">
+          <video
+            id="demo-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="assets/video-poster.png"
+            aria-label="Caller Number Locator 9-second animated product showcase"
+          >
+            <source src="assets/demo-preview.mp4" type="video/mp4" />
+            Your browser does not support HTML5 video. View our product screenshots above.
+          </video>
+          <div class="video-bar">
+            <span><strong>3-Stage Walkthrough:</strong> 01 Incoming Call Scan · 02 Explainable Number DNA · 03 Consent-Only Location Halo</span>
+            <div class="video-controls">
+              <button type="button" class="btn btn-lime btn-sm" id="video-play-btn">Pause Demo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Number DNA Simulator -->
+    <section class="section" id="simulator">
+      <div class="container">
+        <div class="emerald-panel">
+          <div class="sim-grid">
+            <div>
+              <span class="pill pill-dark">Interactive Preview · No Personal Data Sent</span>
+              <h2 style="font-size:clamp(1.7rem,3vw,2.35rem);margin:14px 0 10px;line-height:1.15;">Preview Explainable <span style="color:#9af024;">Number DNA</span> Scoring</h2>
+              <p style="color:rgba(255,255,255,0.82);margin:0;">
+                Test how Caller Number Locator structures country dial metadata, operator prefix allocation, and 5-segment community spam reputation right inside the iOS app.
+              </p>
+
+              <form id="dna-sim-form" class="sim-input-row" aria-label="Number DNA interactive simulator">
+                <label for="sim-country" class="skip-link">Country dial code</label>
+                <select id="sim-country" aria-label="Country dial code">
+                  <option value="+1">🇺🇸 +1</option>
+                  <option value="+44">🇬🇧 +44</option>
+                  <option value="+212">🇲🇦 +212</option>
+                  <option value="+33">🇫🇷 +33</option>
+                  <option value="+49">🇩🇪 +49</option>
+                </select>
+                <label for="sim-phone" class="skip-link">Phone number</label>
+                <input id="sim-phone" type="tel" value="415 890 4421" placeholder="Enter sample digits..." />
+                <button type="submit" class="btn btn-lime btn-sm">Analyze</button>
+              </form>
+
+              <div class="sample-chips" aria-label="Sample numbers">
+                <button type="button" class="sample-chip" data-sample="clean">Clean US Mobile</button>
+                <button type="button" class="sample-chip" data-sample="spam">Flagged Robocall</button>
+                <button type="button" class="sample-chip" data-sample="intl">International Profile</button>
+              </div>
+            </div>
+
+            <div class="sim-result-card" aria-live="polite">
+              <div class="dna-header">
+                <div>
+                  <span class="pill" id="sim-badge">0 Reports</span>
+                  <h3 id="sim-title" style="margin:8px 0 2px;font-size:1.22rem;">Verified Mobile Allocation</h3>
+                  <div id="sim-number" style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--text-secondary);font-size:0.9rem;">+1 415 890 4421</div>
+                </div>
+                <div class="dna-ring" id="sim-ring" style="--pct:14;">
+                  <div class="dna-ring-inner">
+                    <span id="sim-score">14</span>
+                    <small>/100</small>
+                  </div>
+                </div>
+              </div>
+
+              <div style="font-size:0.84rem;font-weight:700;margin-bottom:4px;">Community Spam Reputation</div>
+              <div class="rep-bars" id="sim-bars" aria-hidden="true">
+                <div class="rep-seg active"></div>
+                <div class="rep-seg active"></div>
+                <div class="rep-seg active"></div>
+                <div class="rep-seg active"></div>
+                <div class="rep-seg active"></div>
+              </div>
+              <div id="sim-rep-text" style="font-size:0.84rem;color:var(--text-secondary);">Community score: 100/100 · Low Risk</div>
+
+              <div class="sim-meta">
+                <div>
+                  <span>Carrier Allocation</span>
+                  <strong id="sim-carrier">North America Mobile (NANP)</strong>
+                </div>
+                <div>
+                  <span>Location Sharing</span>
+                  <strong id="sim-location">Consent Required (~1.5 km)</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Feature Showcase -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="pill">Complete Phone Intelligence Suite</span>
+          <h2>Built for Accuracy, Native iOS Speed &amp; Radical Privacy</h2>
+          <p>Every feature is engineered around Apple's native CallKit, Core Location, and StoreKit 2 frameworks — with transparent consent boundaries and zero dark patterns.</p>
+        </div>
+
+        <div class="feature-split">
+          <article class="media-card">
+            <img src="assets/feature-shield.png" alt="3D emerald glass shield over concentric lime Spam Radar rings deflecting robocall and phishing threats" width="1200" height="900" loading="lazy" />
+            <div class="media-card-body">
+              <span class="pill">Apple CallKit Native</span>
+              <h3>Call Shield, Spam Radar &amp; iOS Blocklist Sync</h3>
+              <p>Identify telemarketers, robocalls, and phishing campaigns before you pick up. Community reports are deduplicated server-side (one report per account per number) and sync seamlessly to your iPhone's native Call Blocking &amp; Identification extension.</p>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <img src="assets/feature-map.png" alt="Stylized city map showing a ~1.5 km quantized consent-only privacy halo and glowing emerald location pin" width="1200" height="900" loading="lazy" />
+            <div class="media-card-body">
+              <span class="pill">Zero Covert Tracking</span>
+              <h3>Consent-Only Location &amp; Trusted Circle</h3>
+              <p>Share your approximate last-known region (~1.5 km quantized city area) voluntarily with invited Trusted Circle members or permitted searchers. Set automatic expiration windows, activate 2-hour emergency sharing, or erase stored coordinates anytime for free.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="bento-3">
+          <article class="feature-card">
+            <div class="icon-square" aria-hidden="true">🧬</div>
+            <h3>Explainable Number DNA</h3>
+            <p>Go beyond a vague label. Inspect itemized risk factors covering carrier prefix allocation, number type, verification transparency, and live community reputation scores.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-square" aria-hidden="true">👁️</div>
+            <h3>Who Searched Me &amp; Invisible Mode</h3>
+            <p>View 7-day search analytics for your number with eligible searcher timelines — or upgrade to Premium Invisible Mode to perform lookups privately without appearing in recipient feeds.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-square" aria-hidden="true">🔐</div>
+            <h3>PBKDF2 PIN &amp; Recovery Key Security</h3>
+            <p>Create your account without SMS OTP friction. Your 6-digit PIN is stretched client-side with 210,000 PBKDF2-HMAC-SHA256 iterations, hardware-bound in iOS Keychain, and protected with a salted SHA-256 Recovery Key.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header center">
+          <span class="pill">Transparent StoreKit 2 Pricing</span>
+          <h2>Start Free. Upgrade Only When You Want Advanced Privacy Shield.</h2>
+          <p>Core safety controls — including disabling location sharing and permanently deleting your account — are <strong>always 100% free</strong>. Optional Premium plans unlock Invisible Mode, hiding public name/photo, and custom Trusted Circle durations.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Weekly -->
+          <div class="plan-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <h3 style="margin:0;font-size:1.25rem;">Weekly</h3>
+              <span class="pill">Flexible</span>
+            </div>
+            <div class="plan-price">$3.99 <span>/ week</span></div>
+            <div class="plan-id">StoreKit ID: Locator_weekly</div>
+            <ul class="check-list">
+              <li>Invisible Mode reverse lookups</li>
+              <li>Hide Public Name &amp; Profile Picture</li>
+              <li>Custom Trusted Circle sharing durations</li>
+              <li>Trusted-only search visibility shield</li>
+              <li>Cancel anytime in Apple Settings</li>
+            </ul>
+            <a class="btn btn-secondary" href="terms-of-use.html#subscriptions">View Plan Terms</a>
+          </div>
+
+          <!-- Monthly -->
+          <div class="plan-card featured">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <h3 style="margin:0;font-size:1.25rem;">Monthly</h3>
+              <span class="pill">MOST POPULAR</span>
+            </div>
+            <div class="plan-price">$5.99 <span>/ month</span></div>
+            <div class="plan-id">StoreKit ID: Locator_monthly</div>
+            <ul class="check-list">
+              <li>Everything in Weekly Premium</li>
+              <li>Full Advanced Privacy Shield suite</li>
+              <li>Hide location freshness timestamps</li>
+              <li>Server-validated multi-device entitlement sync</li>
+              <li>Save over 62% compared to Weekly</li>
+            </ul>
+            <a class="btn btn-primary" href="terms-of-use.html#subscriptions">Choose Monthly →</a>
+          </div>
+
+          <!-- Yearly -->
+          <div class="plan-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <h3 style="margin:0;font-size:1.25rem;">Yearly</h3>
+              <span class="pill">BEST VALUE</span>
+            </div>
+            <div class="plan-price">$69.99 <span>/ year</span></div>
+            <div class="plan-id">StoreKit ID: Locator_yearly</div>
+            <ul class="check-list">
+              <li>Uninterrupted 12-month Premium access</li>
+              <li>Invisible Mode &amp; Privacy Shield controls</li>
+              <li>Priority community Spam Radar protection</li>
+              <li>Single annual Apple App Store billing</li>
+              <li>Cancel anytime ≥24h before renewal</li>
+            </ul>
+            <a class="btn btn-secondary" href="terms-of-use.html#subscriptions">View Plan Terms</a>
+          </div>
+        </div>
+
+        <p style="text-align:center;color:var(--text-tertiary);font-size:0.84rem;max-width:740px;margin:20px auto 0;">
+          Payment is charged to your Apple Account at confirmation of purchase. Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current period in iPhone Settings → Apple Account → Subscriptions. Read our <a href="terms-of-use.html#subscriptions">Terms of Use</a> and <a href="privacy-policy.html">Privacy Policy</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- SEO FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header center">
+          <span class="pill">Frequently Asked Questions</span>
+          <h2>Everything You Need to Know About Caller Number Locator</h2>
+          <p>Clear answers on reverse phone lookups, Apple CallKit blocking, ethical consent-based location sharing, and your privacy rights.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item" data-open="true">
+            <button type="button" class="faq-btn" aria-expanded="true">
+              <span>Can Caller Number Locator track a phone number without the owner's consent?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              No. Caller Number Locator never locates or tracks any person from a phone number alone. Location sharing is strictly voluntary and opt-in: a user must grant Apple iOS Core Location permission AND turn on sharing inside the app. By default, only a quantized approximate city area (~1.5 km) is shared, signals expire automatically, and anyone can turn off sharing and erase stored location data for free at any time.
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>How do I enable iOS Call Blocking &amp; Caller Identification?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Open your iPhone <strong>Settings → Apps → Phone → Call Blocking &amp; Identification</strong> and toggle <strong>Caller Number Locator</strong> ON. Apple requires this manual permission step for all native CallKit Call Directory Extensions. Caller Number Locator never intercepts live phone call audio or SMS messages.
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>Why do some profiles show an "UNVERIFIED" badge?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Caller Number Locator allows fast registration with an international phone number and 6-digit security PIN without requiring SMS OTP fees. To protect against impersonation and keep users informed, accounts that have not completed phone-ownership verification are transparently labeled <strong>UNVERIFIED</strong> across profiles and Number DNA. You can report suspected impersonation directly inside any Number Profile or via our <a href="contact.html">Contact Us</a> takedown portal.
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>How does Premium Invisible Mode protect my searches?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              When an active Premium subscriber enables Invisible Mode, our backend suppresses their identity (name, number, and avatar) from appearing in the searched user's <em>Who Searched Me</em> feed while preserving their own private Search History. Strictly private server-side anti-abuse rate limits remain active to prevent misuse and are never visible to other users.
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>How do I delete my account, erase my data, or dispute a spam report?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Inside the app, go to <strong>Profile → Settings → Delete Account Permanently</strong> and confirm your 6-digit PIN to immediately erase your profile, stored location, private search history, and Firebase Auth account. To dispute a community spam label or submit a GDPR/CCPA data request, visit our <a href="contact.html">Contact &amp; Takedown Portal</a>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img src="assets/app-icon.png" alt="Caller Number Locator logo" width="38" height="38" />
+            <span>Caller Number Locator</span>
+          </a>
+          <p style="color:var(--text-secondary);font-size:0.9rem;margin-top:12px;max-width:34ch;">
+            Privacy-first iOS reverse phone lookup, explainable Number DNA risk intelligence, Apple CallKit spam blocking, and consent-only Trusted Circle location sharing.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Product</h3>
+          <ul>
+            <li><a href="#demo">Video Walkthrough</a></li>
+            <li><a href="#simulator">Number DNA Preview</a></li>
+            <li><a href="#features">Call Shield &amp; Locate</a></li>
+            <li><a href="#pricing">Weekly, Monthly &amp; Yearly Plans</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal &amp; Trust</h3>
+          <ul>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-use.html">Terms of Use (EULA)</a></li>
+            <li><a href="privacy-policy.html#gdpr">GDPR &amp; CCPA Rights</a></li>
+            <li><a href="terms-of-use.html#subscriptions">Subscription Disclosures</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Support &amp; Safety</h3>
+          <ul>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="contact.html#takedown">Impersonation &amp; Removal</a></li>
+            <li><a href="contact.html#dispute">Dispute a Spam Label</a></li>
+            <li><a href="mailto:support@callernumberlocator.app">support@callernumberlocator.app</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Caller Number Locator. All rights reserved.</span>
+        <span>Apple, iPhone, iOS, CallKit, and StoreKit are trademarks of Apple Inc.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

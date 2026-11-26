@@ -1,0 +1,16 @@
+{
+  "name": "Caller Number Locator",
+  "short_name": "Caller Locator",
+  "description": "Real-time iOS Caller ID, Reverse Phone Lookup, Spam Radar, Number DNA, and Consent-Only Location Intelligence.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F6FAF4",
+  "theme_color": "#27730F",
+  "icons": [
+    {
+      "src": "assets/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

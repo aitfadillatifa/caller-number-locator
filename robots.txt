@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aitfadillatifa.github.io/caller-number-locator/sitemap.xml
